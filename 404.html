@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>頁面重新導向中…</title>
+    <script>
+      (function () {
+        var path = window.location.pathname;
+        var base = '/slide/learning-portfolio/';
+        if (path.indexOf(base) === 0) {
+          sessionStorage.setItem(
+            'spa_redirect',
+            path + window.location.search + window.location.hash
+          );
+          window.location.replace(base);
+        }
+      })();
+    </script>
+  </head>
+  <body style="font-family: system-ui, sans-serif; padding: 40px; text-align: center;">
+    <h1>找不到頁面</h1>
+    <p><a href="/slide/">返回簡報首頁</a></p>
+  </body>
+</html>

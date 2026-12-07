@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>教學簡報與互動網頁 | yicheng3</title>
+    <style>
+      :root {
+        --bg: #faf8f3;
+        --surface: #ffffff;
+        --text: #14213d;
+        --muted: #52607a;
+        --accent: #d97706;
+        --accent-soft: #fef3c7;
+        --border: #e2ddd0;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #12161f;
+          --surface: #1a2130;
+          --text: #f3f4f6;
+          --muted: #9ca3af;
+          --accent: #f59e0b;
+          --accent-soft: rgba(245, 158, 11, 0.16);
+          --border: #2a3347;
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100dvh;
+        font-family: "PingFang TC", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .container {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 40px 20px 64px;
+      }
+
+      header {
+        margin-bottom: 32px;
+      }
+
+      .eyebrow {
+        display: inline-block;
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        color: var(--accent);
+        background: var(--accent-soft);
+        padding: 4px 10px;
+        border-radius: 999px;
+        margin-bottom: 12px;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: clamp(26px, 4vw, 34px);
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+
+      .subtitle {
+        margin: 0;
+        color: var(--muted);
+        font-size: 15px;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 18px;
+      }
+
+      .card {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 22px;
+        text-decoration: none;
+        color: inherit;
+        transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      .card:hover,
+      .card:focus-visible {
+        transform: translateY(-2px);
+        border-color: var(--accent);
+        box-shadow: 0 10px 24px rgba(20, 33, 61, 0.08);
+        outline: none;
+      }
+
+      .card-tag {
+        display: inline-block;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--accent);
+        margin-bottom: 8px;
+      }
+
+      .card h2 {
+        margin: 0 0 8px;
+        font-size: 20px;
+        font-weight: 700;
+      }
+
+      .card p {
+        margin: 0 0 18px;
+        font-size: 14px;
+        color: var(--muted);
+      }
+
+      .card-footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--accent);
+        padding-top: 12px;
+        border-top: 1px solid var(--border);
+      }
+
+      footer {
+        margin-top: 48px;
+        font-size: 13px;
+        color: var(--muted);
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <span class="eyebrow">GitHub Pages 簡報入口</span>
+        <h1>教學簡報與互動網頁</h1>
+        <p class="subtitle">點擊下方卡片即可在電腦、平板或手機瀏覽器直接開啟簡報。</p>
+      </header>
+
+      <section class="grid" aria-label="簡報列表">
+        <a class="card" href="./learning-portfolio/s/learning-portfolio-admissions">
+          <div>
+            <span class="card-tag">升學輔導 · open-slide</span>
+            <h2>學習歷程升學課</h2>
+            <p>116 學測／申請入學與學習歷程檔案備課簡報，含互動頁面與圖表。</p>
+          </div>
+          <div class="card-footer">
+            <span>開啟簡報</span>
+            <span aria-hidden="true">→</span>
+          </div>
+        </a>
+      </section>
+
+      <footer>
+        <p>之後新增 HTML 簡報時，只需放入新資料夾並在首頁加上卡片即可。</p>
+      </footer>
+    </main>
+  </body>
+</html>

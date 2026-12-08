@@ -7,13 +7,17 @@
     <script>
       (function () {
         var path = window.location.pathname;
-        var base = '/slide/learning-portfolio/';
-        if (path.indexOf(base) === 0) {
-          sessionStorage.setItem(
-            'spa_redirect',
-            path + window.location.search + window.location.hash
-          );
-          window.location.replace(base);
+        var bases = ['/slide/learning-portfolio/', '/slide/math-in-music/'];
+        for (var i = 0; i < bases.length; i++) {
+          var base = bases[i];
+          if (path.indexOf(base) === 0) {
+            sessionStorage.setItem(
+              'spa_redirect',
+              path + window.location.search + window.location.hash
+            );
+            window.location.replace(base);
+            return;
+          }
         }
       })();
     </script>
